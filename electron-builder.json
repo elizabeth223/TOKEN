@@ -1,0 +1,34 @@
+{
+  "appId": "com.crypto.autopublisher",
+  "productName": "Crypto Auto Publisher",
+  "directories": {
+    "output": "dist-electron",
+    "buildResources": "assets"
+  },
+  "asar": true,
+  "asarUnpack": [
+    "dist/**/*",
+    "node_modules/better-sqlite3/**/*"
+  ],
+  "win": {
+    "target": [
+      {
+        "target": "nsis",
+        "arch": ["x64"]
+      }
+    ]
+  },
+  "nsis": {
+    "oneClick": false,
+    "allowToChangeInstallationDirectory": true,
+    "createDesktopShortcut": true,
+    "createStartMenuShortcut": true,
+    "shortcutName": "Crypto Auto Publisher",
+    "uninstallDisplayName": "Crypto Auto Publisher"
+  },
+  "files": [
+    "dist/**/*",
+    "node_modules/**/*",
+    "package.json"
+  ]
+}
